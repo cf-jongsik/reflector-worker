@@ -9,9 +9,9 @@
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
-		"wrangler": "^4.125.0"
+		"wrangler": "^4.177.0"
 	},
 	"dependencies": {
-		"hono": "^4.13.4"
+		"hono": "^5.0.6"
 	}
 }
